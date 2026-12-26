@@ -1,0 +1,15 @@
+altered analytic constants rejected 5
+finite projected dual and amplitude controls 90
+Gauss controls V1 and V_infinity 0.9567496263743542 1.1368379496296548
+gamma 128 scaled gaps, finest midpoint grid 1.1092991205283582 1.1092991205283136
+gamma 256 scaled gaps, finest midpoint grid 1.1229781133330021 1.1229781133330021
+gamma 512 scaled gaps, finest midpoint grid 1.1298852708324973 1.1298852708324973
+gamma 1024 scaled gaps, finest midpoint grid 1.1333559013446177 1.1333559013449748
+gamma 2048 scaled gaps, finest midpoint grid 1.1350954970900486 1.1350954970900486
+rational bisection controls [0.015989583333333335, 0.29375, 0.10927750410509031, 0.1842294574438971]
+gamma 125.66370614359172 scaled gap 1.108793941901472 scaled successive reductions [0.9331518 0.4725092 0.685581  0.702774  0.7072633 0.7083978]
+gamma 128 scaled gap 1.1092991170040039 scaled successive reductions [0.9335768 0.4727249 0.6858936 0.7030944 0.7075857 0.7087208]
+gamma 256 scaled gap 1.1229781097660736 scaled successive reductions [0.9450862 0.4785634 0.6943553 0.7117689 0.7163153 0.7174643]
+gamma 512 scaled gap 1.1298852672683701 scaled successive reductions [0.9508986 0.4815093 0.6986271 0.716148  0.7207223 0.7218784]
+gamma 1024 scaled gap 1.1333558975210543 scaled successive reductions [0.9538192 0.482989  0.7007733 0.718348  0.7229364 0.724096 ]
+160 independent collocation cases, three bad controls rejected.
